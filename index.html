@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Visor WebXR Estereoscópico</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.164/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner"></div>
+        <p>Cargando imágenes...</p>
+    </div>
+
+    <div id="header" style="display: none;">
+        <h1>Visor Estereoscópico</h1>
+    </div>
+
+    <div id="vr-button-container" style="display: none;">
+        </div>
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+</html>
